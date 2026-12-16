@@ -10,7 +10,6 @@ section with the resulting slug.
 ## How-tos
 
 ## Competitor / pricing analyses (verify pricing at publish time)
-14. CapCut Pro commercial license: what you can and can't use in client work
 15. Submagic vs Bloom Clipper: when animated captions matter more than manual framing
 16. The real 3-year cost of a $20-40/mo clipping subscription, plotted against a $29 one-time tool
 
@@ -56,3 +55,4 @@ section with the resulting slug.
 - 2026-12-09 — Vizard vs Bloom Clipper: Credit Math for a Creator Posting Daily — `vizard-vs-bloom-clipper-credit-math-daily-poster`
 - 2026-12-11 — Kapwing Per-Seat Pricing: What a 5-Person Agency Team Actually Pays Per Year — `kapwing-per-seat-pricing-5-person-agency-team`
 - 2026-12-14 — Descript's Media-Minutes Overhaul: How It Changed the Real Cost of Clipping in Descript — `descript-media-minutes-pricing-2026`
+- 2026-12-16 — CapCut Pro's Commercial License: What You Can and Can't Use in Client Work — `capcut-pro-commercial-license-client-work`
