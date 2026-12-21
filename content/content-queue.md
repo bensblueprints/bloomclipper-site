@@ -10,7 +10,6 @@ section with the resulting slug.
 ## How-tos
 
 ## Competitor / pricing analyses (verify pricing at publish time)
-16. The real 3-year cost of a $20-40/mo clipping subscription, plotted against a $29 one-time tool
 
 ## Industry deep-dives (expand beyond the 15 launch /for/ pages)
 17. Vertical clipping for real estate teams running multiple listings a week
@@ -56,3 +55,4 @@ section with the resulting slug.
 - 2026-12-14 — Descript's Media-Minutes Overhaul: How It Changed the Real Cost of Clipping in Descript — `descript-media-minutes-pricing-2026`
 - 2026-12-16 — CapCut Pro's Commercial License: What You Can and Can't Use in Client Work — `capcut-pro-commercial-license-client-work`
 - 2026-12-18 — Submagic vs Bloom Clipper: When Animated Captions Matter More Than Manual Framing — `submagic-vs-bloom-clipper-captions-vs-framing`
+- 2026-12-21 — The Real 3-Year Cost of a $20-40/Month Clipping Subscription vs. a $29 One-Time Tool — `3-year-cost-clipping-subscription-vs-one-time-tool`
