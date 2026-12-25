@@ -12,7 +12,6 @@ section with the resulting slug.
 ## Competitor / pricing analyses (verify pricing at publish time)
 
 ## Industry deep-dives (expand beyond the 15 launch /for/ pages)
-17. Vertical clipping for real estate teams running multiple listings a week
 18. How churches are building a social media ministry on a volunteer budget
 19. Why news publishers need local-only video tools for embargoed footage
 20. Vertical clip workflows for CrossFit and gym coaches posting daily form checks
@@ -56,3 +55,4 @@ section with the resulting slug.
 - 2026-12-16 — CapCut Pro's Commercial License: What You Can and Can't Use in Client Work — `capcut-pro-commercial-license-client-work`
 - 2026-12-18 — Submagic vs Bloom Clipper: When Animated Captions Matter More Than Manual Framing — `submagic-vs-bloom-clipper-captions-vs-framing`
 - 2026-12-21 — The Real 3-Year Cost of a $20-40/Month Clipping Subscription vs. a $29 One-Time Tool — `3-year-cost-clipping-subscription-vs-one-time-tool`
+- 2026-12-25 — Vertical Clipping for Real Estate Teams Running Multiple Listings a Week — `vertical-clipping-real-estate-teams-multiple-listings`
